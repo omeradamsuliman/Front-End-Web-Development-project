@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Alex Taylor, a Front-End Web Developer specializing in accessible, responsive, and modern web applications.">
+    <title>Alex Taylor | Front-End Web Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>Alex Taylor</h1>
+                <p class="subtitle">Front-End Web Developer</p>
+            </div>
+            <button id="menu-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation menu">
+                &#9776;
+            </button>
+            <nav role="navigation" aria-label="Main Navigation">
+                <ul id="nav-list">
+                    <li><a href="#about-me">About Me</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about-me">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am a passionate front-end web developer focused on building clean, 
+                user-friendly, and accessible websites. I enjoy turning complex problems into 
+                simple, responsive designs using modern HTML, CSS, and JavaScript.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="filter-buttons" role="group" aria-label="Filter projects by category">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web-app">Web Apps</button>
+                <button class="filter-btn" data-filter="api">API Integration</button>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card" data-category="web-app">
+                    <h3>Task Manager Web App</h3>
+                    <figure>
+                        <svg width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="Preview illustration of the Task Manager web application interface showing daily to-do items and priority tags">
+                            <rect width="600" height="320" fill="#e2e8f0" rx="6"/>
+                            <rect x="40" y="30" width="520" height="40" fill="#0f172a" rx="4"/>
+                            <rect x="40" y="90" width="520" height="55" fill="#ffffff" rx="4"/>
+                            <rect x="40" y="160" width="520" height="55" fill="#ffffff" rx="4"/>
+                            <rect x="40" y="230" width="520" height="55" fill="#ffffff" rx="4"/>
+                            <text x="300" y="56" font-family="sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Task Manager Preview</text>
+                        </svg>
+                        <figcaption>A responsive task tracking application built with HTML, CSS, and JavaScript.</figcaption>
+                    </figure>
+                    <p>
+                        Developed a browser-based task manager that allows users to create, filter, 
+                        and organize daily tasks with local storage persistence.
+                    </p>
+                </article>
+
+                <article class="project-card" data-category="api">
+                    <h3>Weather Dashboard</h3>
+                    <figure>
+                        <svg width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="Preview illustration of the Weather Dashboard displaying a five-day forecast with temperature metrics">
+                            <rect width="600" height="320" fill="#e0f2fe" rx="6"/>
+                            <rect x="40" y="30" width="520" height="90" fill="#0369a1" rx="4"/>
+                            <rect x="40" y="140" width="160" height="140" fill="#ffffff" rx="4"/>
+                            <rect x="220" y="140" width="160" height="140" fill="#ffffff" rx="4"/>
+                            <rect x="400" y="140" width="160" height="140" fill="#ffffff" rx="4"/>
+                            <text x="300" y="82" font-family="sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">Weather Dashboard Preview</text>
+                        </svg>
+                        <figcaption>Real-time weather forecasting dashboard using a public weather API.</figcaption>
+                    </figure>
+                    <p>
+                        Built a dynamic weather application that fetches live forecasts by city name 
+                        and displays temperature, humidity, and wind speed metrics.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>HTML5 &amp; Semantic Markup</li>
+                <li>CSS3, Flexbox &amp; Grid</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Web Accessibility (WCAG &amp; ARIA)</li>
+                <li>Responsive Web Design</li>
+                <li>Git &amp; GitHub Version Control</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                    <small class="error-msg" id="name-error" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required placeholder="jane@example.com">
+                    <small class="error-msg" id="email-error" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                    <small class="error-msg" id="message-error" aria-live="polite"></small>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+                <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Alex Taylor. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
