@@ -11,3 +11,4 @@
 - `styles.css` — Responsive CSS3 layout using Flexbox, Grid, and WCAG-compliant contrast.
 - `script.js` — Interactive mobile navigation menu, project category filtering, and contact form validation.
 - `.vscode/` — Workspace settings and recommended VS Code extensions (Live Server & GitHub Copilot).
+# Front-End-Web-Development-project
